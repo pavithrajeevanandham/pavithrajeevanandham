@@ -1,6 +1,5 @@
 import React from "react";
 import MailIcon from "../icons/MailIcon";
-import PhoneIcon from "../icons/PhoneIcon";
 import GithubIcon from "../icons/GithubIcon";
 import LinkedinIcon from "../icons/LinkedinIcon";
 import { T } from "../tokens";
